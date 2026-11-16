@@ -6,12 +6,15 @@ and prints the reply plus token usage.
 
 from pathlib import Path
 
+import os
+
 import anthropic
 from dotenv import load_dotenv
 
 load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
-MODEL = "claude-haiku-5-5"  # cheapest current model; fine for a smoke test
+# Smoke test: use the cheap model from .env (falls back to Haiku 5.5).
+MODEL = os.getenv("CLAUDE_MODEL_FAST", "claude-haiku-5-5")
 
 client = anthropic.Anthropic()  # picks up ANTHROPIC_API_KEY from the environment
 
