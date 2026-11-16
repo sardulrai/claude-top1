@@ -1,0 +1,16 @@
+[project]
+name = "claude-top1"
+version = "0.1.0"
+description = "24-week hands-on programme building with Claude (BFSI projects, synthetic data)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic",
+    "python-dotenv",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
