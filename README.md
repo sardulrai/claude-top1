@@ -9,7 +9,7 @@ Every project is set in lending / BFSI (credit memos, bank statements, bureau da
 | Week | Starts | Module | Project | Status |
 |---|---|---|---|---|
 | [W00](./w00_setup/) | 16 Nov | Setup & orientation | Environment + first API call + baseline | Not started |
-| [W01](./w01_api_foundations/) | 23 Nov | The Claude API from first principles | ClaudeCLI - a production-grade terminal client | Not started |
+| [W01](./w01_api_foundations/) | 23 Nov | The Claude API from first principles | ClaudeCLI - a production-grade terminal client | Built, tested, benchmarked (18 Dec) - judge pending |
 | [W02](./w02_prompt_engineering/) | 30 Nov | Prompt engineering as an engineering discipline | Credit Memo Writer - versioned prompts with a scoreboard | Not started |
 | [W03](./w03_structured_outputs_documents/) | 07 Dec | Structured outputs, PDFs, vision & document extraction | StatementIQ - bank statement & KYC extraction engine | Not started |
 | [W04](./w04_evals_foundations/) | 14 Dec | Evals foundations | EvalKit - eval harness + CI gate for the credit memo writer | Not started |
@@ -40,6 +40,7 @@ Every project is set in lending / BFSI (credit memos, bank statements, bureau da
 uv sync                  # install dependencies
 cp .env.example .env     # then put your API key in .env
 uv run w00_setup/hello.py
+cd w01_api_foundations && uv run python -m claudecli   # W01: ClaudeCLI
 ```
 
 Each week's folder has its own README with what was built, how it was evaluated and the design decisions.

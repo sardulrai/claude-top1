@@ -1,0 +1,444 @@
+{
+  "summary": {
+    "started": "2026-12-18T09:41:13+05:30",
+    "finished": "2026-12-18T09:45:07+05:30",
+    "usd_inr": 93.04,
+    "session": {
+      "turns": 20,
+      "input_tokens": 184335,
+      "output_tokens": 18290,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.027578500000000002,
+      "cost_inr": 2.5659036400000006,
+      "latency_mean_s": 5.913639865000732,
+      "latency_mean_ci95": [
+        5.3108656850003175,
+        6.422292400000151
+      ],
+      "latency_p50_s": 6.386549000046216,
+      "latency_p90_s": 6.906051700003445,
+      "ttft_mean_s": 3.1841875500136263,
+      "ttft_mean_ci95": [
+        2.47561348890627,
+        3.8765450778171524
+      ],
+      "ttft_p50_s": 3.074478500057012,
+      "ttft_p90_s": 4.993941100081429,
+      "precount_err_pct_mean": 0.0,
+      "precount_err_pct_max": 0.0,
+      "total_retries": 0
+    },
+    "compare_by_model": {
+      "claude-haiku-5-5": {
+        "n": 5,
+        "cost_usd_total": 0.0036094,
+        "output_tokens_mean": 1411.2,
+        "latency_mean_s": 7.208094639983028,
+        "words_mean": 268.2,
+        "fallbacks_served": 0
+      },
+      "claude-sonnet-5-5": {
+        "n": 5,
+        "cost_usd_total": 0.079128,
+        "output_tokens_mean": 1550.0,
+        "latency_mean_s": 11.909697339986451,
+        "words_mean": 280.2,
+        "fallbacks_served": 0
+      }
+    },
+    "edge_cases": {
+      "unknown_model": {
+        "status": 404,
+        "error": "NotFoundError",
+        "seconds": 0.6
+      },
+      "invalid_key": {
+        "status": 401,
+        "error": "AuthenticationError",
+        "retries": 0
+      },
+      "max_tokens_continue": {
+        "first_stop": "max_tokens",
+        "first_output_tokens": 80,
+        "continued_stop": "end_turn",
+        "continued_output_tokens": 563
+      },
+      "ctrl_c": {
+        "cancelled": true,
+        "chunks_before_cancel": 5,
+        "seconds_to_return_after_interrupt": 0.113
+      },
+      "log_secret_scan": {
+        "log_file": "2026-12-18.jsonl",
+        "lines": 93,
+        "real_key_found": false,
+        "sk_ant_strings_found": 0
+      }
+    }
+  },
+  "session_turns": [
+    {
+      "id": "P01",
+      "input_tokens": 289,
+      "output_tokens": 1024,
+      "precount": 289,
+      "cost_usd": 0.0005409,
+      "latency_s": 6.21047659998294,
+      "ttft_s": null,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P02",
+      "input_tokens": 1343,
+      "output_tokens": 1024,
+      "precount": 1343,
+      "cost_usd": 0.0006462999999999999,
+      "latency_s": 6.225093299988657,
+      "ttft_s": 4.085566499968991,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P03",
+      "input_tokens": 2406,
+      "output_tokens": 1024,
+      "precount": 2406,
+      "cost_usd": 0.0007526,
+      "latency_s": 6.566968400031328,
+      "ttft_s": null,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P04",
+      "input_tokens": 3472,
+      "output_tokens": 679,
+      "precount": 3472,
+      "cost_usd": 0.0006867,
+      "latency_s": 4.72780110000167,
+      "ttft_s": 1.6658632000908256,
+      "stop_reason": "end_turn",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P05",
+      "input_tokens": 4187,
+      "output_tokens": 912,
+      "precount": 4187,
+      "cost_usd": 0.0008747000000000001,
+      "latency_s": 6.694635699968785,
+      "ttft_s": 1.2047982999356464,
+      "stop_reason": "end_turn",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P06",
+      "input_tokens": 5133,
+      "output_tokens": 247,
+      "precount": 5133,
+      "cost_usd": 0.0006368000000000001,
+      "latency_s": 2.497238399926573,
+      "ttft_s": 0.9129772000014782,
+      "stop_reason": "end_turn",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P07",
+      "input_tokens": 5423,
+      "output_tokens": 1024,
+      "precount": 5423,
+      "cost_usd": 0.0010543000000000002,
+      "latency_s": 7.179366199998185,
+      "ttft_s": 4.993941100081429,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P08",
+      "input_tokens": 6501,
+      "output_tokens": 1024,
+      "precount": 6501,
+      "cost_usd": 0.0011621,
+      "latency_s": 6.385325000039302,
+      "ttft_s": 5.977928700041957,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P09",
+      "input_tokens": 7566,
+      "output_tokens": 1024,
+      "precount": 7566,
+      "cost_usd": 0.0012686,
+      "latency_s": 6.386549000046216,
+      "ttft_s": 4.041332400054671,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P10",
+      "input_tokens": 8631,
+      "output_tokens": 1024,
+      "precount": 8631,
+      "cost_usd": 0.0013751,
+      "latency_s": 6.848317299969494,
+      "ttft_s": 5.011993600055575,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P11",
+      "input_tokens": 9704,
+      "output_tokens": 1024,
+      "precount": 9704,
+      "cost_usd": 0.0014824,
+      "latency_s": 6.403552899952047,
+      "ttft_s": 4.870806199964136,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P12",
+      "input_tokens": 10776,
+      "output_tokens": 335,
+      "precount": 10776,
+      "cost_usd": 0.0012451,
+      "latency_s": 2.7106927999993786,
+      "ttft_s": 0.9825218999758363,
+      "stop_reason": "end_turn",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P13",
+      "input_tokens": 11165,
+      "output_tokens": 1024,
+      "precount": 11165,
+      "cost_usd": 0.0016285,
+      "latency_s": 6.460662099998444,
+      "ttft_s": 3.074478500057012,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P14",
+      "input_tokens": 12226,
+      "output_tokens": 1024,
+      "precount": 12226,
+      "cost_usd": 0.0017346000000000002,
+      "latency_s": 6.906051700003445,
+      "ttft_s": 2.5156029999488965,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P15",
+      "input_tokens": 13298,
+      "output_tokens": 1024,
+      "precount": 13298,
+      "cost_usd": 0.0018418000000000002,
+      "latency_s": 5.119404199998826,
+      "ttft_s": 3.440904699964449,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P16",
+      "input_tokens": 14366,
+      "output_tokens": 1024,
+      "precount": 14366,
+      "cost_usd": 0.0019486000000000002,
+      "latency_s": 7.452940299990587,
+      "ttft_s": 3.2286925999214873,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P17",
+      "input_tokens": 15427,
+      "output_tokens": 1024,
+      "precount": 15427,
+      "cost_usd": 0.0020547,
+      "latency_s": 6.4660718000959605,
+      "ttft_s": 3.0643289000727236,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P18",
+      "input_tokens": 16493,
+      "output_tokens": 1024,
+      "precount": 16493,
+      "cost_usd": 0.0021613,
+      "latency_s": 6.140010499977507,
+      "ttft_s": 2.9349307999946177,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P19",
+      "input_tokens": 17556,
+      "output_tokens": 757,
+      "precount": 17556,
+      "cost_usd": 0.0021341000000000003,
+      "latency_s": 5.057257500011474,
+      "ttft_s": 1.5472168000414968,
+      "stop_reason": "end_turn",
+      "attempts": 1,
+      "request_id": null
+    },
+    {
+      "id": "P20",
+      "input_tokens": 18373,
+      "output_tokens": 1024,
+      "precount": 18373,
+      "cost_usd": 0.0023493000000000003,
+      "latency_s": 5.834382500033826,
+      "ttft_s": 3.761491500074044,
+      "stop_reason": "max_tokens",
+      "attempts": 1,
+      "request_id": null
+    }
+  ],
+  "compare_rows": [
+    {
+      "id": "P04",
+      "model": "claude-haiku-5-5",
+      "served_model": "claude-haiku-5-5",
+      "input_tokens": 163,
+      "output_tokens": 2630,
+      "cost_usd": 0.0013312999999999999,
+      "latency_s": 10.768625500029884,
+      "ttft_s": 9.480479800025932,
+      "words": 162,
+      "stop_reason": "end_turn"
+    },
+    {
+      "id": "P04",
+      "model": "claude-sonnet-5-5",
+      "served_model": "claude-sonnet-5-5",
+      "input_tokens": 163,
+      "output_tokens": 2324,
+      "cost_usd": 0.023566,
+      "latency_s": 14.754896600032225,
+      "ttft_s": 13.111411200021394,
+      "words": 152,
+      "stop_reason": "end_turn"
+    },
+    {
+      "id": "P05",
+      "model": "claude-haiku-5-5",
+      "served_model": "claude-haiku-5-5",
+      "input_tokens": 160,
+      "output_tokens": 653,
+      "cost_usd": 0.0003425,
+      "latency_s": 4.444668299984187,
+      "ttft_s": 0.6977663000579923,
+      "words": 325,
+      "stop_reason": "end_turn"
+    },
+    {
+      "id": "P05",
+      "model": "claude-sonnet-5-5",
+      "served_model": "claude-sonnet-5-5",
+      "input_tokens": 160,
+      "output_tokens": 1117,
+      "cost_usd": 0.01149,
+      "latency_s": 9.935198599938303,
+      "ttft_s": 2.5258452999405563,
+      "words": 423,
+      "stop_reason": "end_turn"
+    },
+    {
+      "id": "P06",
+      "model": "claude-haiku-5-5",
+      "served_model": "claude-haiku-5-5",
+      "input_tokens": 158,
+      "output_tokens": 1253,
+      "cost_usd": 0.0006422999999999999,
+      "latency_s": 5.458083999925293,
+      "ttft_s": 4.898528099991381,
+      "words": 103,
+      "stop_reason": "end_turn"
+    },
+    {
+      "id": "P06",
+      "model": "claude-sonnet-5-5",
+      "served_model": "claude-sonnet-5-5",
+      "input_tokens": 158,
+      "output_tokens": 1365,
+      "cost_usd": 0.013966,
+      "latency_s": 9.196382699999958,
+      "ttft_s": 8.208416700013913,
+      "words": 100,
+      "stop_reason": "end_turn"
+    },
+    {
+      "id": "P09",
+      "model": "claude-haiku-5-5",
+      "served_model": "claude-haiku-5-5",
+      "input_tokens": 162,
+      "output_tokens": 1470,
+      "cost_usd": 0.0007512,
+      "latency_s": 8.706426599994302,
+      "ttft_s": 2.527930499985814,
+      "words": 524,
+      "stop_reason": "end_turn"
+    },
+    {
+      "id": "P09",
+      "model": "claude-sonnet-5-5",
+      "served_model": "claude-sonnet-5-5",
+      "input_tokens": 162,
+      "output_tokens": 1786,
+      "cost_usd": 0.018184,
+      "latency_s": 15.747572899912484,
+      "ttft_s": 8.331759099964984,
+      "words": 430,
+      "stop_reason": "end_turn"
+    },
+    {
+      "id": "P11",
+      "model": "claude-haiku-5-5",
+      "served_model": "claude-haiku-5-5",
+      "input_tokens": 171,
+      "output_tokens": 1050,
+      "cost_usd": 0.0005421,
+      "latency_s": 6.662668799981475,
+      "ttft_s": 4.24891139997635,
+      "words": 227,
+      "stop_reason": "end_turn"
+    },
+    {
+      "id": "P11",
+      "model": "claude-sonnet-5-5",
+      "served_model": "claude-sonnet-5-5",
+      "input_tokens": 171,
+      "output_tokens": 1158,
+      "cost_usd": 0.011922,
+      "latency_s": 9.914435900049284,
+      "ttft_s": 4.489476600079797,
+      "words": 296,
+      "stop_reason": "end_turn"
+    }
+  ]
+}

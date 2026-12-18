@@ -1,0 +1,39 @@
+# ---------------------------------------------------------------------------
+# ClaudeCLI runtime settings. Edit here, not in Python.
+# Precedence for the model: --model flag  >  CLAUDE_MODEL env var  >  default_model below.
+# ---------------------------------------------------------------------------
+
+default_model: claude-sonnet-5-5
+
+# Output cap per turn. We always stream, so a large value is safe (no HTTP timeout risk).
+# Lower it (e.g. 300) to see the max_tokens -> "continue?" path in action.
+max_tokens: 16000
+
+# USD -> INR for the cost meter. Update together with the source/date.
+usd_inr: 93.04
+usd_inr_source: "FBIL reference rate, 4 Dec 2026 (indicative; check fbil.org.in)"
+
+# Stretch goal: count input tokens (free endpoint) BEFORE sending and warn above this budget.
+precount_tokens: true
+token_budget_warn: 30000
+
+# Automatic prompt caching. In a long chat the whole history is re-sent every turn; with this on,
+# the repeated part is billed at the cache-read price (~10% of input). See RESULTS.md for the saving.
+auto_cache: true
+
+# Server-side refusal fallback (beta). Only applied to models in fallback_models.
+refusal_fallbacks: true
+fallback_models: [claude-opus-5-5, claude-sonnet-5-5, claude-fable-5-2]
+
+# /compare sends one prompt to these two models.
+compare_models: [claude-haiku-5-5, claude-sonnet-5-5]
+
+# Retry policy: exponential backoff with full jitter on 408/409/429/5xx/529 and network errors.
+retry:
+  max_attempts: 5        # total tries, including the first
+  base_delay_s: 1.0      # first back-off ceiling; doubles each attempt
+  max_delay_s: 30.0      # never sleep longer than this
+
+# Sent as a new user turn when the user accepts "continue?" after max_tokens.
+# (Assistant prefill is not supported on current models, so we cannot simply resume the assistant turn.)
+continue_prompt: "Your previous reply was cut off by the length limit. Continue exactly where you stopped, without repeating anything."

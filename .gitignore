@@ -32,3 +32,5 @@ desktop.ini
 # Never commit real customer data
 real_data/
 *.real.*
+.coverage
+coverage.xml

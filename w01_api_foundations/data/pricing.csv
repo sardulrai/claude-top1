@@ -1,0 +1,8 @@
+model_id,input_usd_per_mtok,output_usd_per_mtok,cache_write_5m_usd_per_mtok,cache_read_usd_per_mtok,batch_discount_pct,source_url,last_checked
+claude-haiku-5-5,0.10,0.50,0.125,0.01,50,https://platform.claude.com/docs/en/about-claude/pricing,2026-11-13
+claude-sonnet-5-5,2.00,10.00,2.50,0.10,50,https://platform.claude.com/docs/en/about-claude/pricing,2026-11-13
+claude-opus-5-5,4.00,20.00,5.00,0.20,50,https://platform.claude.com/docs/en/about-claude/pricing,2026-11-13
+claude-fable-5-2,8.00,40.00,10.00,0.20,50,https://platform.claude.com/docs/en/about-claude/pricing,2026-11-13
+claude-opus-5,5.00,25.00,6.25,0.50,50,https://platform.claude.com/docs/en/about-claude/pricing,2026-11-13
+claude-opus-4-8,5.00,25.00,6.25,0.50,50,https://platform.claude.com/docs/en/about-claude/pricing,2026-11-13
+claude-sonnet-5,2.00,10.00,2.50,0.20,50,https://platform.claude.com/docs/en/about-claude/pricing,2026-11-13

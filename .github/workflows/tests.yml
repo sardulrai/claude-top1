@@ -1,0 +1,21 @@
+# Runs every week's tests on each push / pull request. No API key needed: the API is mocked.
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - name: Install Python + dependencies (from uv.lock)
+        run: uv sync --locked
+      - name: Lint (W01 package and tests)
+        run: uv run ruff check w01_api_foundations/claudecli w01_api_foundations/tests w01_api_foundations/scripts
+      - name: W01 tests
+        run: uv run pytest w01_api_foundations -q

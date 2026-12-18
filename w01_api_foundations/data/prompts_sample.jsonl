@@ -1,0 +1,25 @@
+{"id": "P01", "profile": "credit-analyst", "prompt": "Summarise the key credit risks of lending Rs 8 lakh unsecured to a 29-year-old salaried software engineer earning Rs 1.1 lakh/month with a 742 bureau score and 2 existing EMIs totalling Rs 22,000."}
+{"id": "P02", "profile": "credit-analyst", "prompt": "Explain FOIR to a new branch credit officer, with a worked example."}
+{"id": "P03", "profile": "credit-analyst", "prompt": "List 10 early-warning signals for MSME loan stress, ranked by predictive strength, and say why."}
+{"id": "P04", "profile": "exec-briefer", "prompt": "Write a 150-word board note on why our NBFC should pilot GenAI in collections, including 2 risks."}
+{"id": "P05", "profile": "exec-briefer", "prompt": "Give me 5 questions to ask an AI vendor pitching an 'AI underwriting' product."}
+{"id": "P06", "profile": "exec-briefer", "prompt": "Explain the difference between an AI agent and an RPA bot to a CFO in 100 words."}
+{"id": "P07", "profile": "credit-analyst", "prompt": "A borrower has 3 NACH bounces in 6 months but salary credits are regular. What could explain this and what would you check?"}
+{"id": "P08", "profile": "credit-analyst", "prompt": "Compare reducing-balance and flat interest for a Rs 2 lakh, 24-month loan at 14% - show EMI and total interest for both."}
+{"id": "P09", "profile": "exec-briefer", "prompt": "Draft an email to the CRO proposing an evaluation framework for a GenAI credit-memo tool."}
+{"id": "P10", "profile": "credit-analyst", "prompt": "What documents would you request from a self-employed restaurant owner applying for a Rs 25 lakh business loan?"}
+{"id": "P11", "profile": "exec-briefer", "prompt": "Summarise the RBI FREE-AI framework in 5 bullets for a non-technical board. If unsure of any detail, say so."}
+{"id": "P12", "profile": "credit-analyst", "prompt": "Translate into simple Hindi: 'Your EMI is due on the 5th of every month. Late payment attracts penal charges.'"}
+{"id": "P13", "profile": "credit-analyst", "prompt": "Classify this complaint into category and priority: 'Third time you people called me at 9:45 pm about my EMI, my mother was scared. This is harassment.'"}
+{"id": "P14", "profile": "exec-briefer", "prompt": "What KPIs would you track for an AI-assisted underwriting pilot in its first 90 days?"}
+{"id": "P15", "profile": "credit-analyst", "prompt": "Write SQL to compute 30+ DPD rate by product from tables loans(loan_id, product_code, current_dpd, status)."}
+{"id": "P16", "profile": "exec-briefer", "prompt": "Give a balanced view: should a mid-size bank build its own LLM platform or use a hyperscaler/vendor?"}
+{"id": "P17", "profile": "credit-analyst", "prompt": "Explain why bureau enquiries in the last 6 months matter, and what threshold you'd use."}
+{"id": "P18", "profile": "credit-analyst", "prompt": "A gold loan customer's LTV moved from 70% to 82% after a gold price drop. What actions do you take?"}
+{"id": "P19", "profile": "exec-briefer", "prompt": "Create a 1-slide outline: 'Our 12-month AI roadmap' for a lending company."}
+{"id": "P20", "profile": "credit-analyst", "prompt": "Spot the inconsistency: declared income Rs 95,000/month; bank statement salary credits Rs 61,500/month; employer letter Rs 95,000 gross."}
+{"id": "P21", "profile": "exec-briefer", "prompt": "What are the top 3 risks of letting an LLM draft customer communications in collections?"}
+{"id": "P22", "profile": "credit-analyst", "prompt": "Compute the EMI for Rs 15,00,000 at 9.25% for 20 years. Show the formula."}
+{"id": "P23", "profile": "exec-briefer", "prompt": "Explain prompt caching and why it matters for cost, in 80 words for a CFO."}
+{"id": "P24", "profile": "credit-analyst", "prompt": "What is DSCR, how is it computed for an MSME, and what is a typical minimum?"}
+{"id": "P25", "profile": "exec-briefer", "prompt": "Write a LinkedIn post (120 words) on what you learned making your first Claude API call as an executive."}

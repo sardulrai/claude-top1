@@ -1,0 +1,29 @@
+ClaudeCLI | model claude-haiku-5-5 | profile default | Rs 93.04/USD | /help for commands
+
+you>  * default          Plain helpful assistant, no domain framing.
+   credit-analyst   Retail / MSME credit analyst at an Indian lender (BFSI).
+   exec-briefer     Writes for CXOs and boards - short, decision-oriented.
+
+you> Profile -> credit-analyst (applies from the next turn; history kept).
+
+you> 
+claude> Days Past Due (DPD) is the number of days a borrower's loan repayment is overdue beyond its scheduled due date, and it is the standard measure RBI uses to classify accounts into SMA buckets (SMA-0, SMA-1, SMA-2) and, at 90+ DPD, as non-performing assets (NPA).
+[claude-haiku-5-5 | in 215 out 111 | cache w 0 r 0 | turn $0.0001 (Rs 0.01) | session $0.0001 (Rs 0.01) | 2.0s, ttft 1.5s | end_turn]
+
+you> 
+claude> SMA-2 is the RBI special mention account category for loans overdue by more than 60 days but not more than 90 days (61 to 90 DPD), flagging the account as showing early stress before it becomes an NPA at 90+ DPD.
+[claude-haiku-5-5 | in 345 out 79 | cache w 0 r 0 | turn $0.0001 (Rs 0.01) | session $0.0002 (Rs 0.01) | 1.0s, ttft 0.7s | end_turn]
+
+you> Saved 4 messages to sessions\demo.json
+
+you> Conversation cleared (cost totals kept).
+
+you> Loaded 4 messages (model claude-haiku-5-5, profile credit-analyst).
+
+you> turns 2 | in 560 out 190 | cache w 0 r 0 | $0.0002 (Rs 0.01 at 93.04/USD)
+
+you> Model -> claude-unknown-x  (warning: not in pricing.csv - cost will show n/a)
+
+you> Model -> claude-haiku-5-5
+
+you> bye
