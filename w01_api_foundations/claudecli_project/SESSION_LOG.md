@@ -6,6 +6,7 @@
 | 18 Dec 2026 | "Start working on this project": build ClaudeCLI end to end in `w01_api_foundations`, with data, notes in the code, and push to GitHub | Course `pricing_template.csv` had `$` signs and stray non-ASCII bytes, so it would not parse | Cleaned copy in `data/pricing.csv`; the parser also tolerates the original format (tested) |
 | 18 Dec 2026 | Build + tests | Multi-turn test failed: the fake SDK stored a reference to the live history list | Fake deep-copies params, like the real SDK serialising at call time |
 | 18 Dec 2026 | Live benchmark | 15/20 turns ended on `max_tokens` at a 1,024 cap, because adaptive thinking spends part of the budget | Kept the 16k default; recorded as a learning; benchmark cap documented as deliberate |
+| 18 Dec 2026 | "Put all project files in one folder, leave the rest as is" | - | Project moved to `w01_api_foundations/claudecli_project/`; own exploration files left in place |
 | 18 Dec 2026 | Benchmark review | No prompt caching, so 184k input tokens were re-sent over 20 turns | Added `auto_cache` (top-level `cache_control`): -54% cost, re-measured |
 | 18 Dec 2026 | Demo transcript | Transcript showed the absolute local path, including the Windows user name | Path removed before committing (public repo) |
 

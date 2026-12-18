@@ -40,7 +40,7 @@ Every project is set in lending / BFSI (credit memos, bank statements, bureau da
 uv sync                  # install dependencies
 cp .env.example .env     # then put your API key in .env
 uv run w00_setup/hello.py
-cd w01_api_foundations && uv run python -m claudecli   # W01: ClaudeCLI
+cd w01_api_foundations/claudecli_project && uv run python -m claudecli   # W01: ClaudeCLI
 ```
 
 Each week's folder has its own README with what was built, how it was evaluated and the design decisions.

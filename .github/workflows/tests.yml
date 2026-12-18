@@ -16,6 +16,6 @@ jobs:
       - name: Install Python + dependencies (from uv.lock)
         run: uv sync --locked
       - name: Lint (W01 package and tests)
-        run: uv run ruff check w01_api_foundations/claudecli w01_api_foundations/tests w01_api_foundations/scripts
+        run: uv run ruff check w01_api_foundations/claudecli_project
       - name: W01 tests
-        run: uv run pytest w01_api_foundations -q
+        run: uv run pytest w01_api_foundations/claudecli_project -q

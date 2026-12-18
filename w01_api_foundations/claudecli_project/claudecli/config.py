@@ -23,8 +23,8 @@ import yaml
 from dotenv import find_dotenv, load_dotenv
 
 # Folder layout, resolved from this file so the CLI works from any working directory.
-PACKAGE_DIR = Path(__file__).resolve().parent          # .../w01_api_foundations/claudecli
-WEEK_DIR = PACKAGE_DIR.parent                          # .../w01_api_foundations
+PACKAGE_DIR = Path(__file__).resolve().parent          # .../w01_api_foundations/claudecli_project/claudecli
+WEEK_DIR = PACKAGE_DIR.parent                          # .../w01_api_foundations/claudecli_project (project root)
 CONFIG_PATH = PACKAGE_DIR / "config.yaml"
 PROFILES_PATH = PACKAGE_DIR / "profiles.yaml"
 PRICING_PATH = WEEK_DIR / "data" / "pricing.csv"
@@ -67,8 +67,10 @@ def load_env() -> None:
     """Load the repo's .env if there is one (local dev). On a fresh clone with only
     ANTHROPIC_API_KEY exported this does nothing, which is fine.
     override=False: a real environment variable always beats the .env file."""
-    found = find_dotenv(usecwd=True) or str(WEEK_DIR.parent / ".env")
-    if Path(found).exists():
+    found = find_dotenv(usecwd=True)
+    if not found:                                     # not under cwd: walk up from the project folder
+        found = next((str(d / ".env") for d in WEEK_DIR.parents if (d / ".env").exists()), "")
+    if found and Path(found).exists():
         load_dotenv(found, override=False)
 
 

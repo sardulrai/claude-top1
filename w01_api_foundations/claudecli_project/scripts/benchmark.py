@@ -1,6 +1,6 @@
 """Live benchmark for RESULTS.md. Spends real (small) money: about USD 0.10 in total.
 
-    uv run python scripts/benchmark.py [--cache on/off] [--session-only]   (from w01_api_foundations)
+    uv run python scripts/benchmark.py [--cache on/off] [--session-only]   (from w01_api_foundations/claudecli_project)
 
 What it measures
   A. 20-turn session on Haiku 5.5 (prompts P01-P20 in ONE conversation, credit-analyst profile):
