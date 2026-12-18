@@ -1,3 +1,8 @@
+# Background and Objective
+- We want to learn claude to the level of top1% claude users and for that we have already created a 24 weeks course here - C:\Users\Sardul.Rai\claude experiments\Top1%. 
+- You have access to that folder already. 
+- We want to create and maintain a folder structure under C:\Users\Sardul.Rai\claude experiments\claude-top1 for every week.
+
 # claude-top1 - rules for Claude
 
 Public portfolio repo for a 24-week Claude builder programme. Python-first, managed with `uv`.
@@ -16,3 +21,9 @@ Public portfolio repo for a 24-week Claude builder programme. Python-first, mana
 
 ## Commits
 - Message format: `W03: <what changed>`.
+
+## Commits
+- For every week, creatre a word document with all the learnings, with a format `W03: <Topics>`.
+
+## Update tracker
+- once the weeks task is done update the tracker present in C:\Users\Sardul.Rai\claude experiments\Top1%
