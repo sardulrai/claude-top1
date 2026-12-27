@@ -51,8 +51,8 @@ beta endpoint, and no fallback fired on these prompts.
 ## 4. Cost meter vs Console (criterion 10): procedure, not yet done
 The meter re-prices `usage` from each response, so it can only differ from the Console if:
 (a) a price in `pricing.csv` is wrong, (b) we miss a usage field, or (c) some calls never get logged.
-- Today's meter total from the logs (`scripts/meter_from_logs.py 2026-12-18`): Haiku 5.5, 50 calls, **USD 0.04464**;
-  Sonnet 5.5, 5 calls, **USD 0.07913**; total **USD 0.12376**.
+- Today's meter total from the logs (`scripts/meter_from_logs.py 2026-12-18`): Haiku 5.5, 51 calls, **USD 0.04484**;
+  Sonnet 5.5, 5 calls, **USD 0.07913**; total **USD 0.12397**.
 - **To do:** in the Console, open Usage/Cost for 18 Dec (UTC), same workspace. Then write
   `error % = |meter - console| / console` here. Any other traffic on this key that day (e.g. `trials.py`) has to be
   subtracted first.
@@ -70,4 +70,4 @@ The meter re-prices `usage` from each response, so it can only differ from the C
    `--no-precount`.
 
 ## 6. Cost of this week's live testing
-About **USD 0.12 (Rs 11.5)** in total, from the log re-pricing above.
+About **USD 0.124 (Rs 11.5)** in total, from the log re-pricing above.
