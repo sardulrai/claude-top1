@@ -71,7 +71,7 @@ Type `/help` inside the CLI for the commands.
 ## Files
 `claudecli/` the package · `tests/` pytest (mocked) · `scripts/` benchmark + log re-pricer ·
 `data/` prompts + prices · `results/` benchmark JSON + demo transcript · `docs/` screenshot ·
-[SPEC.md](SPEC.md) · [PLAN.md](PLAN.md) · [SESSION_LOG.md](SESSION_LOG.md) · [RESULTS.md](RESULTS.md) ·
+[PROJECT_REPORT.md](PROJECT_REPORT.md) (full report, start here) · [SPEC.md](SPEC.md) · [PLAN.md](PLAN.md) · [SESSION_LOG.md](SESSION_LOG.md) · [RESULTS.md](RESULTS.md) ·
 [DECISIONS.md](DECISIONS.md) · [WALKTHROUGH.md](WALKTHROUGH.md) · `W01 - Claude API Foundations.docx` (learnings)
 
 Your own exploration scripts from the week ([quickstart.py](../quickstart.py), [trials.py](../trials.py),
